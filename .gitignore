@@ -133,7 +133,7 @@ dmypy.json
 logs/
 *.db
 *.sqlite
-!/data/finrl_trading.db
+!/data/finrl_trading.7z
 .cache/
 temp/
 tmp/
