@@ -129,10 +129,11 @@ dmypy.json
 .pyre/
 
 # Project specific
-/data
+/data/*
 logs/
 *.db
 *.sqlite
+!/data/finrl_trading.db
 .cache/
 temp/
 tmp/
